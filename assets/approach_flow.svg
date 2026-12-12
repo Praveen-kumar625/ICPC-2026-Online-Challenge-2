@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="331.2pt" viewBox="0 0 828 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T04:32:26.463967</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.6.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.2 
+L 828 331.2 
+L 828 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.632 266.22 
+L 127.728 266.22 
+Q 142.512 266.22 142.512 252.03 
+L 142.512 104.97 
+Q 142.512 90.78 127.728 90.78 
+L 31.632 90.78 
+Q 16.848 90.78 16.848 104.97 
+L 16.848 252.03 
+Q 16.848 266.22 31.632 266.22 
+z
+" clip-path="url(#p056a18dcd6)" style="fill: #14213d"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 164.688 266.22 
+L 260.784 266.22 
+Q 275.568 266.22 275.568 252.03 
+L 275.568 104.97 
+Q 275.568 90.78 260.784 90.78 
+L 164.688 90.78 
+Q 149.904 90.78 149.904 104.97 
+L 149.904 252.03 
+Q 149.904 266.22 164.688 266.22 
+z
+" clip-path="url(#p056a18dcd6)" style="fill: #0e7c7b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 297.744 266.22 
+L 393.84 266.22 
+Q 408.624 266.22 408.624 252.03 
+L 408.624 104.97 
+Q 408.624 90.78 393.84 90.78 
+L 297.744 90.78 
+Q 282.96 90.78 282.96 104.97 
+L 282.96 252.03 
+Q 282.96 266.22 297.744 266.22 
+z
+" clip-path="url(#p056a18dcd6)" style="fill: #0e7c7b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 430.8 266.22 
+L 526.896 266.22 
+Q 541.68 266.22 541.68 252.03 
+L 541.68 104.97 
+Q 541.68 90.78 526.896 90.78 
+L 430.8 90.78 
+Q 416.016 90.78 416.016 104.97 
+L 416.016 252.03 
+Q 416.016 266.22 430.8 266.22 
+z
+" clip-path="url(#p056a18dcd6)" style="fill: #0e7c7b"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 563.856 266.22 
+L 659.952 266.22 
+Q 674.736 266.22 674.736 252.03 
+L 674.736 104.97 
+Q 674.736 90.78 659.952 90.78 
+L 563.856 90.78 
+Q 549.072 90.78 549.072 104.97 
+L 549.072 252.03 
+Q 549.072 266.22 563.856 266.22 
+z
+" clip-path="url(#p056a18dcd6)" style="fill: #f2a007"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 696.912 266.22 
+L 793.008 266.22 
+Q 807.792 266.22 807.792 252.03 
+L 807.792 104.97 
+Q 807.792 90.78 793.008 90.78 
+L 696.912 90.78 
+Q 682.128 90.78 682.128 104.97 
+L 682.128 252.03 
+Q 682.128 266.22 696.912 266.22 
+z
+" clip-path="url(#p056a18dcd6)" style="fill: #14213d"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #14213d; font: 700 16px 'DejaVu Sans'; text-anchor: middle" x="414" y="26.925" transform="rotate(-0 414 26.925)">How My Solver Works, Step by Step</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #ffffff; font: 700 11.5px 'DejaVu Sans'; text-anchor: middle" x="79.68" y="131.363281" transform="rotate(-0 79.68 131.363281)">1. Read Input</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffffff; font: 10px 'DejaVu Sans'" transform="translate(45.213594 203.545703)">Agents, rules,</text>
+    <text style="fill: #ffffff; font: 10px 'DejaVu Sans'" transform="translate(26.587812 217.023047)">place ranges, budget</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 141.822117 178.5 
+Q 146.206585 178.5 148.131378 178.5 
+" style="fill: none; stroke: #14213d; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 144.131378 176.5 
+L 148.131378 178.5 
+L 144.131378 180.5 
+" style="fill: none; stroke: #14213d; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="fill: #ffffff; font: 700 11.5px 'DejaVu Sans'" transform="translate(178.015883 124.879617)">2. Starting</text>
+    <text style="fill: #ffffff; font: 700 11.5px 'DejaVu Sans'" transform="translate(190.738656 137.846945)">Orders</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #ffffff; font: 10px 'DejaVu Sans'" transform="translate(169.103188 203.545703)">Beam search and</text>
+    <text style="fill: #ffffff; font: 10px 'DejaVu Sans'" transform="translate(174.613344 217.023047)">NEH style rules</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 274.878117 178.5 
+Q 279.262585 178.5 281.187378 178.5 
+" style="fill: none; stroke: #14213d; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 277.187378 176.5 
+L 281.187378 178.5 
+L 277.187378 180.5 
+" style="fill: none; stroke: #14213d; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="fill: #ffffff; font: 700 11.5px 'DejaVu Sans'" transform="translate(310.924539 124.924539)">3. Improve</text>
+    <text style="fill: #ffffff; font: 700 11.5px 'DejaVu Sans'" transform="translate(314.473367 137.802023)">the Order</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #ffffff; font: 10px 'DejaVu Sans'" transform="translate(295.471688 203.545703)">Tabu search + ALNS</text>
+    <text style="fill: #ffffff; font: 10px 'DejaVu Sans'" transform="translate(304.417 217.023047)">with fast scoring</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 407.934117 178.5 
+Q 412.318585 178.5 414.243378 178.5 
+" style="fill: none; stroke: #14213d; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 410.243378 176.5 
+L 414.243378 178.5 
+L 410.243378 180.5 
+" style="fill: none; stroke: #14213d; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="fill: #ffffff; font: 700 11.5px 'DejaVu Sans'" transform="translate(451.038664 124.924539)">4. Polish</text>
+    <text style="fill: #ffffff; font: 700 11.5px 'DejaVu Sans'" transform="translate(449.640695 137.802023)">Windows</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #ffffff; font: 10px 'DejaVu Sans'" transform="translate(432.981594 203.545703)">Exact segment DP</text>
+    <text style="fill: #ffffff; font: 10px 'DejaVu Sans'" transform="translate(446.030813 217.023047)">on 18 agents</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 540.990117 178.5 
+Q 545.374585 178.5 547.299378 178.5 
+" style="fill: none; stroke: #14213d; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 543.299378 176.5 
+L 547.299378 178.5 
+L 543.299378 180.5 
+" style="fill: none; stroke: #14213d; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="fill: #14213d; font: 700 11.5px 'DejaVu Sans'" transform="translate(575.612516 124.924539)">5. Small N?</text>
+    <text style="fill: #14213d; font: 700 11.5px 'DejaVu Sans'" transform="translate(576.80025 137.802023)">Prove Best</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #14213d; font: 10px 'DejaVu Sans'" transform="translate(565.936812 203.545703)">Branch and bound</text>
+    <text style="fill: #14213d; font: 10px 'DejaVu Sans'" transform="translate(565.644625 217.023047)">proves the answer</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 674.046117 178.5 
+Q 678.430585 178.5 680.355378 178.5 
+" style="fill: none; stroke: #14213d; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 676.355378 176.5 
+L 680.355378 178.5 
+L 676.355378 180.5 
+" style="fill: none; stroke: #14213d; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="fill: #ffffff; font: 700 11.5px 'DejaVu Sans'" transform="translate(722.320273 124.924539)">6. Best</text>
+    <text style="fill: #ffffff; font: 700 11.5px 'DejaVu Sans'" transform="translate(707.214844 137.802023)">Answer Out</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #ffffff; font: 10px 'DejaVu Sans'" transform="translate(693.62875 203.545703)">Clock checked again</text>
+    <text style="fill: #ffffff; font: 10px 'DejaVu Sans'" transform="translate(689.642031 217.023047)">and again, best saved</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #5d6d7e; font: italic 11px 'DejaVu Sans'; text-anchor: middle" x="414" y="293.31" transform="rotate(-0 414 293.31)">Fast scoring trick: when one agent moves, only the small change is counted. Lakhs of changes fit in 5 seconds.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p056a18dcd6">
+   <rect x="10.8" y="10.8" width="806.4" height="309.6"/>
+  </clipPath>
+ </defs>
+</svg>

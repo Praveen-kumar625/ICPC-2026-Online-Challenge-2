@@ -8,7 +8,7 @@
 My solver for **Problem A** of the **ICPC 2026 Online Challenge 2**, hosted on Codeforces as contest 2291.
 I started in Python at 830.5 points. I finished with a best score of **889.438** in C++.
 
-![One page summary of the problem and my work](assets/infographic.png)
+![One page summary of the problem and my work](assets/infographic.svg)
 
 ---
 
@@ -52,7 +52,7 @@ where the curve becomes a simple sum. Then every small change became easy to cou
 
 ## My Approach
 
-![How my solver works, step by step](assets/approach_flow.png)
+![How my solver works, step by step](assets/approach_flow.svg)
 
 My solver works in simple steps:
 
@@ -86,7 +86,7 @@ Full detail is in [docs/APPROACH.md](docs/APPROACH.md).
 
 ## My Results
 
-![My score journey from Python to C++](assets/score_journey.png)
+![My score journey from Python to C++](assets/score_journey.svg)
 
 | Version | Language | Score | Small note |
 |---------|----------|------:|------------|
@@ -104,7 +104,7 @@ Full detail is in [docs/APPROACH.md](docs/APPROACH.md).
 | v100 | C++ | 888.874 | My last submitted version |
 | v108 | C++ | — | Ready, but not submitted yet |
 
-![Points on every test, v100 and v90](assets/per_test_v100.png)
+![Points on every test, v100 and v90](assets/per_test_v100.svg)
 
 The red bars are the hard tests. On these tests, even good solvers get below 30 points.
 My best version and my last version are very close on every test.
@@ -159,10 +159,10 @@ It is the same code, formatted neatly with proper spacing.
 icpc2291-repo/
 ├── README.md                  <- you are here
 ├── assets/                    <- all images and graphs
-│   ├── infographic.png
-│   ├── approach_flow.png
-│   ├── score_journey.png
-│   └── per_test_v100.png
+│   ├── infographic.svg
+│   ├── approach_flow.svg
+│   ├── score_journey.svg
+│   └── per_test_v100.svg
 ├── src/
 │   ├── solver.cpp             <- latest solver (v108 line)
 │   └── solver_formatted.cpp   <- same code, neatly formatted

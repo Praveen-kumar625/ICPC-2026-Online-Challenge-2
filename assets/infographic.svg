@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="619.2pt" viewBox="0 0 828 619.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T04:32:26.736732</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.6.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 619.2 
+L 828 619.2 
+L 828 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24.24 90.48 
+L 803.76 90.48 
+Q 817.2 90.48 817.2 77.2 
+L 817.2 24.08 
+Q 817.2 10.8 803.76 10.8 
+L 24.24 10.8 
+Q 10.8 10.8 10.8 24.08 
+L 10.8 77.2 
+Q 10.8 90.48 24.24 90.48 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #14213d"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 34.992 318.896 
+L 262.128 318.896 
+Q 275.568 318.896 275.568 305.616 
+L 275.568 121.024 
+Q 275.568 107.744 262.128 107.744 
+L 34.992 107.744 
+Q 21.552 107.744 21.552 121.024 
+L 21.552 305.616 
+Q 21.552 318.896 34.992 318.896 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #eef3f6; stroke: #0e7c7b; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 34.992 162.856 
+L 262.128 162.856 
+Q 275.568 162.856 275.568 149.576 
+L 275.568 121.024 
+Q 275.568 107.744 262.128 107.744 
+L 34.992 107.744 
+Q 21.552 107.744 21.552 121.024 
+L 21.552 149.576 
+Q 21.552 162.856 34.992 162.856 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #0e7c7b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 24.24 160.2 
+L 272.88 160.2 
+L 272.88 137.624 
+L 24.24 137.624 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #0e7c7b"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 300.432 318.896 
+L 527.568 318.896 
+Q 541.008 318.896 541.008 305.616 
+L 541.008 121.024 
+Q 541.008 107.744 527.568 107.744 
+L 300.432 107.744 
+Q 286.992 107.744 286.992 121.024 
+L 286.992 305.616 
+Q 286.992 318.896 300.432 318.896 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #eef3f6; stroke: #14213d; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 300.432 162.856 
+L 527.568 162.856 
+Q 541.008 162.856 541.008 149.576 
+L 541.008 121.024 
+Q 541.008 107.744 527.568 107.744 
+L 300.432 107.744 
+Q 286.992 107.744 286.992 121.024 
+L 286.992 149.576 
+Q 286.992 162.856 300.432 162.856 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #14213d"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 289.68 160.2 
+L 538.32 160.2 
+L 538.32 137.624 
+L 289.68 137.624 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #14213d"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 565.872 318.896 
+L 793.008 318.896 
+Q 806.448 318.896 806.448 305.616 
+L 806.448 121.024 
+Q 806.448 107.744 793.008 107.744 
+L 565.872 107.744 
+Q 552.432 107.744 552.432 121.024 
+L 552.432 305.616 
+Q 552.432 318.896 565.872 318.896 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #eef3f6; stroke: #f2a007; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 565.872 162.856 
+L 793.008 162.856 
+Q 806.448 162.856 806.448 149.576 
+L 806.448 121.024 
+Q 806.448 107.744 793.008 107.744 
+L 565.872 107.744 
+Q 552.432 107.744 552.432 121.024 
+L 552.432 149.576 
+Q 552.432 162.856 565.872 162.856 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #f2a007"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 555.12 160.2 
+L 803.76 160.2 
+L 803.76 137.624 
+L 555.12 137.624 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #f2a007"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 34.992 551.296 
+L 393.168 551.296 
+Q 406.608 551.296 406.608 538.016 
+L 406.608 346.784 
+Q 406.608 333.504 393.168 333.504 
+L 34.992 333.504 
+Q 21.552 333.504 21.552 346.784 
+L 21.552 538.016 
+Q 21.552 551.296 34.992 551.296 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #eef3f6; stroke: #0e7c7b; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 34.992 388.616 
+L 393.168 388.616 
+Q 406.608 388.616 406.608 375.336 
+L 406.608 346.784 
+Q 406.608 333.504 393.168 333.504 
+L 34.992 333.504 
+Q 21.552 333.504 21.552 346.784 
+L 21.552 375.336 
+Q 21.552 388.616 34.992 388.616 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #0e7c7b"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 24.24 385.96 
+L 403.92 385.96 
+L 403.92 363.384 
+L 24.24 363.384 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #0e7c7b"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 431.472 551.296 
+L 793.008 551.296 
+Q 806.448 551.296 806.448 538.016 
+L 806.448 346.784 
+Q 806.448 333.504 793.008 333.504 
+L 431.472 333.504 
+Q 418.032 333.504 418.032 346.784 
+L 418.032 538.016 
+Q 418.032 551.296 431.472 551.296 
+z
+" clip-path="url(#pd7c0e4887c)" style="fill: #14213d"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffffff; font: 700 19px 'DejaVu Sans'; text-anchor: middle" x="414" y="36.032" transform="rotate(-0 414 36.032)">Optimal Multi-Agent Collaboration Routing</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #bfd9d9; font: 12px 'DejaVu Sans'; text-anchor: middle" x="414" y="68.568" transform="rotate(-0 414 68.568)">ICPC 2026 Online Challenge 2  •  Codeforces Contest 2291, Problem A</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffffff; font: 700 13px 'DejaVu Sans'; text-anchor: middle" x="148.56" y="139.883188" transform="rotate(-0 148.56 139.883188)">The Problem</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 195.498203)">• Up to 500 AI agents</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 211.434059)">• Fix one running order</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 227.369914)">• Some agents before others</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 243.30577)">• Every agent has a place range</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 259.241625)">• Token cost inside budget</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 275.17748)">• Good neighbours = bonus</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 291.113336)">• Risky neighbours = minus</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #ffffff; font: 700 13px 'DejaVu Sans'; text-anchor: middle" x="414" y="139.883188" transform="rotate(-0 414 139.883188)">How Marks Work</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(309.84 195.498203)">Marks = 100 x Quality</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(309.84 211.434059)">          x Cost part x Risk part</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(309.84 227.369914)"/>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(309.84 243.30577)">• 25 tests, 100 marks each</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(309.84 259.241625)">• Cost near budget cuts fast</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(309.84 275.17748)">• Risk cuts slowly, surely</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(309.84 291.113336)">• I worked in log space:</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(309.84 307.049191)">  curve becomes simple sum</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #14213d; font: 700 13px 'DejaVu Sans'; text-anchor: middle" x="679.44" y="139.883188" transform="rotate(-0 679.44 139.883188)">Limits of the Game</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(575.28 195.498203)">• Time: only 5 seconds</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(575.28 211.434059)">• Memory: 256 MB</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(575.28 227.369914)">• My solver: under 40 MB</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(575.28 243.30577)"/>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(575.28 259.241625)">• One version crossed memory</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(575.28 275.17748)">  limit and got zero marks</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(575.28 291.113336)">• After that, memory check</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(575.28 307.049191)">  in every single version</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #ffffff; font: 700 13px 'DejaVu Sans'; text-anchor: middle" x="214.08" y="365.592406" transform="rotate(-0 214.08 365.592406)">My Approach</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 421.258203)">1. Beam search + NEH starting orders</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 437.194059)">2. Tabu search + ALNS improvement</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 453.129914)">3. Exact segment DP polish (18 agents)</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 469.06577)">4. Branch and bound proves small tests</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 485.001625)">5. Fast scoring: count only the change</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 500.93748)"/>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 516.873336)">Famous methods like ant colony and</text>
+    <text style="fill: #14213d; font: 11.5px 'DejaVu Sans'" transform="translate(44.4 532.809191)">genetic search lost to simple tabu search.</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #bfd9d9; font: 700 13px 'DejaVu Sans'; text-anchor: middle" x="612.24" y="366.04" transform="rotate(-0 612.24 366.04)">My Result</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #f2a007; font: 700 34px 'DejaVu Sans'; text-anchor: middle" x="612.24" y="413.184" transform="rotate(-0 612.24 413.184)">889.438</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #ffffff; font: 11.5px 'DejaVu Sans'; text-anchor: middle" x="612.24" y="451.696" transform="rotate(-0 612.24 451.696)">Best score (v90)  •  Last submitted v100 = 888.874</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #ffffff; font: 11.5px 'DejaVu Sans'; text-anchor: middle" x="612.24" y="482.24" transform="rotate(-0 612.24 482.24)">Python start: 830.523  →  C++ gave +53 points</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #bfd9d9; font: 11.5px 'DejaVu Sans'; text-anchor: middle" x="612.24" y="512.784" transform="rotate(-0 612.24 512.784)">Top players near 914 — gap of about 25 points</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #5d6d7e; font: 11.5px 'DejaVu Sans'; text-anchor: middle" x="414" y="580.512" transform="rotate(-0 414 580.512)">By Praveen Kumar Jayswal  •  B.Tech CSE, 2028 batch  •  Codeforces: Praveen_4446</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd7c0e4887c">
+   <rect x="10.8" y="10.8" width="806.4" height="597.6"/>
+  </clipPath>
+ </defs>
+</svg>

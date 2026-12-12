@@ -11,7 +11,7 @@ Time limit is 5 seconds per test. Memory limit is 256 MB.
 
 ## Score Journey
 
-![My score journey from Python to C++](../assets/score_journey.png)
+![My score journey from Python to C++](../assets/score_journey.svg)
 
 | Version | Language | Codeforces score | What changed |
 |---------|----------|-----------------:|--------------|
@@ -47,7 +47,7 @@ not small tuning. That is the truth of this contest for me.
 
 ## Points on Every Test
 
-![Points on every test, v100 and v90](../assets/per_test_v100.png)
+![Points on every test, v100 and v90](../assets/per_test_v100.svg)
 
 This chart uses the real judge report of v100 (total 888.874)
 and v90 (total 889.438). Full judge reports are saved in this folder:
