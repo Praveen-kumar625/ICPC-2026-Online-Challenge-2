@@ -1,0 +1,17 @@
+# Compiled files
+solver
+solver.exe
+*.o
+*.out
+a.out
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+__pycache__/
